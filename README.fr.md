@@ -2,15 +2,17 @@
 
 [English](README.md) | **Français**
 
-Add-on pour **WoW Forever** : il trouve à l'hôtel des ventes les armures, capes, colliers et anneaux meilleurs que ceux que tu portes.
+Add-on pour **WoW Forever** : il trouve à l'hôtel des ventes les armes, armures et bijoux meilleurs que ceux que tu portes.
 
-## [⬇ Télécharger Stuff Malin 1.3.0](https://github.com/Moriedroc/StuffMalin-Telechargement/raw/main/StuffMalin.zip)
+## [⬇ Télécharger Stuff Malin 1.4.0](https://github.com/Moriedroc/StuffMalin-Telechargement/raw/main/StuffMalin.zip)
 
 ## Ce qu'il fait
 
 - Compare les pièces en vente à ton équipement et affiche la meilleure pour chaque emplacement.
 - Tient compte de ton niveau, de ta classe, de ton budget et de ton style de jeu (mêlée, agilité, lanceur de sorts, soigneur, tank).
-- Évite les pièces qui te feraient perdre tes caractéristiques.
+- Ne propose que les armes que ton personnage sait manier, et te prévient si ta compétence est faible.
+- Écarte les objets que tu ne peux pas utiliser (métier, classe ou réputation requis).
+- Te laisse choisir ce qui compte : la valeur de chaque caractéristique, et celles à ne jamais perdre.
 - Fonctionne seul, ou avec Auctionator s'il est installé.
 
 L'add-on n'achète rien à ta place : c'est toujours toi qui valides. L'interface est en français, anglais ou allemand, selon la langue du jeu.
@@ -22,13 +24,14 @@ L'add-on n'achète rien à ta place : c'est toujours toi qui valides. L'interfac
    Tu dois obtenir `AddOns\StuffMalin\StuffMalin.toc`, sans dossier StuffMalin en double.
 3. Ferme complètement WoW et relance-le.
 
-**Mise à jour :** télécharge le nouveau zip et remplace l'ancien dossier `StuffMalin`.
+**Mise à jour :** télécharge le nouveau zip et remplace l'ancien dossier `StuffMalin`, puis refais un scan. Tes réglages sont gardés.
 
 ## Utilisation
 
 1. Ouvre l'hôtel des ventes : la fenêtre s'affiche toute seule.
 2. Clique sur **Scanner** et laisse l'hôtel des ventes ouvert jusqu'à la fin. Le jeu impose 15 minutes entre deux scans.
-3. Clique sur **Chercher** pour trouver une pièce, ou sur **Suivant** si elle est déjà vendue.
+3. Choisis un onglet : **Armures et anneaux** ou **Armes et bijoux**. L'onglet **Réglages** sert à fixer tes priorités.
+4. Clique sur **Chercher** pour trouver une pièce, ou sur **Suivant** si elle est déjà vendue.
 
 | Commande | Effet |
 |---|---|
@@ -39,7 +42,8 @@ L'add-on n'achète rien à ta place : c'est toujours toi qui valides. L'interfac
 ## Limites
 
 - Les prix datent du dernier scan : une pièce peut déjà être vendue.
-- Les armes, boucliers et bijoux (trinkets) ne sont pas encore gérés.
+- Les effets spéciaux (« Utiliser », « Chances quand vous touchez ») ne sont pas comptés, et les reliques ne sont pas encore gérées.
+- La vitesse des armes est affichée, mais ne compte pas dans le choix.
 
 ## Un problème ?
 

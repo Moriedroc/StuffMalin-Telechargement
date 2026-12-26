@@ -2,15 +2,17 @@
 
 **English** | [Français](README.fr.md)
 
-A **WoW Forever** add-on that finds armor, cloaks, necklaces and rings at the auction house that are better than what you are wearing.
+A **WoW Forever** add-on that finds weapons, armor, jewelry and trinkets at the auction house that are better than what you are wearing.
 
-## [⬇ Download Stuff Malin 1.3.0](https://github.com/Moriedroc/StuffMalin-Telechargement/raw/main/StuffMalin.zip)
+## [⬇ Download Stuff Malin 1.4.0](https://github.com/Moriedroc/StuffMalin-Telechargement/raw/main/StuffMalin.zip)
 
 ## What it does
 
 - Compares the items for sale with your gear and shows the best pick for each slot.
 - Takes into account your level, class, budget and playstyle (melee, agility, caster, healer, tank).
-- Avoids items that would make you lose your main stats.
+- Only suggests weapons your character can use, and warns you when your weapon skill is low.
+- Skips items you can't use (profession, class or reputation required).
+- Lets you choose what matters: the value of each stat, and the stats you never want to lose.
 - Works on its own, or with Auctionator if you have it installed.
 
 The add-on never buys anything for you: you always confirm the purchase yourself.
@@ -24,13 +26,14 @@ The add-on never buys anything for you: you always confirm the purchase yourself
    You should end up with `AddOns\StuffMalin\StuffMalin.toc`, without a second StuffMalin folder inside.
 3. Close WoW completely, then start it again.
 
-**Updating:** download the new zip and replace the old `StuffMalin` folder.
+**Updating:** download the new zip and replace the old `StuffMalin` folder, then scan again. Your settings are kept.
 
 ## How to use it
 
 1. Open the auction house: the window appears automatically.
 2. Click **Scan** and keep the auction house open until it finishes. The game only allows one scan every 15 minutes.
-3. Click **Search** to find an item, or **Next** if it has already been sold.
+3. Choose a tab: **Armor & rings** or **Weapons & trinkets**. The **Settings** tab lets you set your own priorities.
+4. Click **Search** to find an item, or **Next** if it has already been sold.
 
 | Command | What it does |
 |---|---|
@@ -41,7 +44,8 @@ The add-on never buys anything for you: you always confirm the purchase yourself
 ## Limitations
 
 - Prices come from the last scan, so an item may already be gone.
-- Weapons, shields and trinkets are not supported yet.
+- Special effects ("Use:", "Chance on hit:") are not counted, and relics are not supported yet.
+- Weapon speed is shown, but does not affect the choice.
 - In languages other than English, French and German, some "Equip:" bonuses may not be counted.
 
 ## Found a problem?
