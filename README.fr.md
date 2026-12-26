@@ -4,7 +4,7 @@
 
 Add-on pour **WoW Forever** : il trouve à l'hôtel des ventes les armes, armures et bijoux meilleurs que ceux que tu portes.
 
-## [⬇ Télécharger Stuff Malin 1.4.0](https://github.com/Moriedroc/StuffMalin-Telechargement/raw/main/StuffMalin.zip)
+## [⬇ Télécharger Stuff Malin 1.4.1](https://github.com/Moriedroc/StuffMalin-Telechargement/raw/main/StuffMalin.zip)
 
 ## Ce qu'il fait
 

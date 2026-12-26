@@ -4,7 +4,7 @@
 
 A **WoW Forever** add-on that finds weapons, armor, jewelry and trinkets at the auction house that are better than what you are wearing.
 
-## [⬇ Download Stuff Malin 1.4.0](https://github.com/Moriedroc/StuffMalin-Telechargement/raw/main/StuffMalin.zip)
+## [⬇ Download Stuff Malin 1.4.1](https://github.com/Moriedroc/StuffMalin-Telechargement/raw/main/StuffMalin.zip)
 
 ## What it does
 
