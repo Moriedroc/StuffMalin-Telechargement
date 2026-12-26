@@ -1,5 +1,22 @@
 Stuff Malin
-Copyright (c) 2026 Moriedroc. Tous droits réservés.
+Copyright (c) 2026 Moriedroc. All rights reserved. / Tous droits réservés.
+
+--- English ---
+
+You may download, install and use this add-on free of charge, for personal use.
+
+Without the author's written permission, you may not:
+- republish it or host it elsewhere, modified or not;
+- distribute a modified version or reuse its code in another project;
+- sell it.
+
+To share the add-on, please link to the official page:
+https://github.com/Moriedroc/StuffMalin-Telechargement
+
+The add-on is provided as is, without warranty.
+World of Warcraft is a trademark of Blizzard Entertainment. This add-on is neither made nor endorsed by Blizzard.
+
+--- Français ---
 
 Tu peux télécharger, installer et utiliser cet add-on gratuitement, pour ton usage personnel.
 
@@ -8,9 +25,7 @@ Sans l'accord écrit de l'auteur, il est interdit de :
 - diffuser une version modifiée ou reprendre son code dans un autre projet ;
 - le vendre.
 
-Pour partager l'add-on, donne le lien de la page officielle :
-https://github.com/Moriedroc/StuffMalin-Telechargement
+Pour partager l'add-on, donne le lien de la page officielle ci-dessus.
 
 L'add-on est fourni tel quel, sans garantie.
-
 World of Warcraft est une marque de Blizzard Entertainment. Cet add-on n'est ni créé ni approuvé par Blizzard.
