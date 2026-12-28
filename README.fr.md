@@ -4,7 +4,7 @@
 
 Add-on pour **WoW Forever** : il trouve à l'hôtel des ventes les armes, armures et bijoux meilleurs que ceux que tu portes.
 
-## [⬇ Télécharger Stuff Malin 1.4.1](https://github.com/Moriedroc/StuffMalin-Telechargement/raw/main/StuffMalin.zip)
+## [⬇ Télécharger Stuff Malin 1.5.0](https://github.com/Moriedroc/StuffMalin-Telechargement/raw/main/StuffMalin.zip)
 
 ## Ce qu'il fait
 
@@ -12,7 +12,9 @@ Add-on pour **WoW Forever** : il trouve à l'hôtel des ventes les armes, armure
 - Tient compte de ton niveau, de ta classe, de ton budget et de ton style de jeu (mêlée, agilité, lanceur de sorts, soigneur, tank).
 - Ne propose que les armes que ton personnage sait manier, et te prévient si ta compétence est faible.
 - Écarte les objets que tu ne peux pas utiliser (métier, classe ou réputation requis).
-- Te laisse choisir ce qui compte : la valeur de chaque caractéristique, et celles à ne jamais perdre.
+- Affiche le gain de chaque pièce en points, et cache les améliorations minuscules.
+- Montre les reliques en vente pour les chamans, paladins et druides, avec leur effet.
+- Te laisse choisir ce qui compte : la valeur de chaque caractéristique, celles à ne jamais perdre, ton école de sorts, et les pièces de tes prochains niveaux.
 - Fonctionne seul, ou avec Auctionator s'il est installé.
 
 L'add-on n'achète rien à ta place : c'est toujours toi qui valides. L'interface est en français, anglais ou allemand, selon la langue du jeu.
@@ -42,7 +44,7 @@ L'add-on n'achète rien à ta place : c'est toujours toi qui valides. L'interfac
 ## Limites
 
 - Les prix datent du dernier scan : une pièce peut déjà être vendue.
-- Les effets spéciaux (« Utiliser », « Chances quand vous touchez ») ne sont pas comptés, et les reliques ne sont pas encore gérées.
+- Les effets spéciaux (« Utiliser », « Chances quand vous touchez ») ne sont pas comptés. Les reliques sont montrées avec leur effet, mais pas classées.
 - La vitesse des armes est affichée, mais ne compte pas dans le choix.
 
 ## Un problème ?

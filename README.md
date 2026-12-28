@@ -4,7 +4,7 @@
 
 A **WoW Forever** add-on that finds weapons, armor, jewelry and trinkets at the auction house that are better than what you are wearing.
 
-## [⬇ Download Stuff Malin 1.4.1](https://github.com/Moriedroc/StuffMalin-Telechargement/raw/main/StuffMalin.zip)
+## [⬇ Download Stuff Malin 1.5.0](https://github.com/Moriedroc/StuffMalin-Telechargement/raw/main/StuffMalin.zip)
 
 ## What it does
 
@@ -12,7 +12,9 @@ A **WoW Forever** add-on that finds weapons, armor, jewelry and trinkets at the 
 - Takes into account your level, class, budget and playstyle (melee, agility, caster, healer, tank).
 - Only suggests weapons your character can use, and warns you when your weapon skill is low.
 - Skips items you can't use (profession, class or reputation required).
-- Lets you choose what matters: the value of each stat, and the stats you never want to lose.
+- Shows the gain of each suggestion in points, and hides the tiny upgrades.
+- Lists the relics for sale for shamans, paladins and druids, with their effect.
+- Lets you choose what matters: the value of each stat, the stats you never want to lose, your spell school, and items for your next levels.
 - Works on its own, or with Auctionator if you have it installed.
 
 The add-on never buys anything for you: you always confirm the purchase yourself.
@@ -44,7 +46,7 @@ The add-on never buys anything for you: you always confirm the purchase yourself
 ## Limitations
 
 - Prices come from the last scan, so an item may already be gone.
-- Special effects ("Use:", "Chance on hit:") are not counted, and relics are not supported yet.
+- Special effects ("Use:", "Chance on hit:") are not counted. Relics are listed with their effect, but not ranked.
 - Weapon speed is shown, but does not affect the choice.
 - In languages other than English, French and German, some "Equip:" bonuses may not be counted.
 
