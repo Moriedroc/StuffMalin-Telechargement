@@ -2,21 +2,24 @@
 
 [English](README.md) | **Français**
 
-Add-on pour **WoW Forever** : il trouve à l'hôtel des ventes les armes, armures et bijoux meilleurs que ceux que tu portes.
+**Tu fais peu ou pas de donjons ? Équipe-toi à l'hôtel des ventes.**
 
-## [⬇ Télécharger Stuff Malin 1.6.0](https://github.com/Moriedroc/StuffMalin-Telechargement/raw/main/StuffMalin.zip)
+Add-on pour **WoW Forever**, pour les joueurs qui font peu ou pas de donjons : il trouve à l'hôtel des ventes les armes, armures et bijoux meilleurs que ceux que tu portes.
+
+## [⬇ Télécharger Stuff Malin 1.7.0](https://github.com/Moriedroc/StuffMalin-Telechargement/raw/main/StuffMalin.zip)
 
 ## Ce qu'il fait
 
 - Compare les pièces en vente à ton équipement et affiche la meilleure pour chaque emplacement.
+- Ouvre la liste des meilleures pièces d'un emplacement, pour comparer et prendre celle que tu préfères.
 - Tient compte de ton niveau, de ta classe, de ton budget et de ton style de jeu (mêlée, agilité, lanceur de sorts, soigneur, tank).
 - Ne propose que les armes que ton personnage sait manier, et te prévient si ta compétence est faible.
 - Écarte les objets que tu ne peux pas utiliser (métier, classe ou réputation requis).
 - Affiche le gain de chaque pièce en points, et cache les améliorations minuscules.
 - Montre les reliques en vente pour les chamans, paladins et druides, avec leur effet.
-- Montre le meilleur butin de donjon pour ton personnage, avec le boss et le donjon (avec l'add-on gratuit [Dungeon Journal](https://www.curseforge.com/wow/addons/dungeonjournal) d'Exehn).
+- Un petit plus : montre le meilleur butin de donjon pour ton personnage, avec le boss et le donjon (avec l'add-on gratuit [Dungeon Journal](https://www.curseforge.com/wow/addons/dungeonjournal) d'Exehn).
 - Fait le bilan de ce que tu gagnes et perds si tu achètes tout.
-- Te laisse choisir ce qui compte : la valeur de chaque caractéristique, celles à ne jamais perdre, ton école de sorts, et les pièces de tes prochains niveaux.
+- Se règle avec quelques questions simples, sans chiffre à taper. Des réglages avancés permettent de choisir la valeur de chaque caractéristique.
 - Fonctionne seul, ou avec Auctionator s'il est installé.
 
 L'add-on n'achète rien à ta place : c'est toujours toi qui valides. L'interface est en français, anglais ou allemand, selon la langue du jeu.
@@ -34,14 +37,14 @@ L'add-on n'achète rien à ta place : c'est toujours toi qui valides. L'interfac
 
 1. Ouvre l'hôtel des ventes : la fenêtre s'affiche toute seule.
 2. Clique sur **Scanner** et laisse l'hôtel des ventes ouvert jusqu'à la fin. Le jeu impose 15 minutes entre deux scans.
-3. Choisis un onglet : **Armures et anneaux** ou **Armes et bijoux**. L'onglet **Donjons** montre quoi viser en donjon. L'onglet **Réglages** sert à fixer tes priorités : voir le [guide des réglages](GUIDE.fr.md).
-4. Clique sur **Chercher** pour trouver une pièce, ou sur **Suivant** si elle est déjà vendue.
+3. Choisis un onglet : **Armures et anneaux** ou **Armes et bijoux**. L'onglet **Donjons** montre quoi viser en donjon. L'onglet **Réglages** te demande comment tu joues. Pour les réglages avancés, voir le [guide des réglages](GUIDE.fr.md).
+4. Clique sur **Chercher** pour trouver une pièce, ou sur **Choix** pour voir les autres bonnes pièces de l'emplacement.
 
 | Commande | Effet |
 |---|---|
 | `/stuff` | Ouvre ou ferme la fenêtre |
 | `/stuff test` | Affiche les bonus lus sur ton équipement |
-| `/stuff reset` | Fait revenir les pièces passées avec « Suivant » |
+| `/stuff reset` | Oublie les pièces que tu as choisies et revient aux pièces conseillées |
 
 ## Limites
 

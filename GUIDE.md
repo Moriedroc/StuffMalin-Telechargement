@@ -1,6 +1,8 @@
 # Stuff Malin settings guide
 
-**In a hurry?** Pick your playstyle with the top-left button, set your budget, and leave the rest alone. The starting values suit most players.
+**In a hurry?** In the **Settings** tab, answer the questions on the simple page and set your budget. That's all: the starting values suit most players.
+
+The rest of this guide covers the **Advanced settings**, for those who want to pick the values themselves.
 
 In game, hover over a setting to see what it does.
 

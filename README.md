@@ -2,21 +2,24 @@
 
 **English** | [Français](README.fr.md)
 
-A **WoW Forever** add-on that finds weapons, armor, jewelry and trinkets at the auction house that are better than what you are wearing.
+**Few or no dungeons? Gear up at the auction house.**
 
-## [⬇ Download Stuff Malin 1.6.0](https://github.com/Moriedroc/StuffMalin-Telechargement/raw/main/StuffMalin.zip)
+A **WoW Forever** add-on for players who run few dungeons, or none. It finds weapons, armor, jewelry and trinkets at the auction house that are better than what you are wearing.
+
+## [⬇ Download Stuff Malin 1.7.0](https://github.com/Moriedroc/StuffMalin-Telechargement/raw/main/StuffMalin.zip)
 
 ## What it does
 
 - Compares the items for sale with your gear and shows the best pick for each slot.
+- Opens a list of the best items for a slot, so you can compare them and choose the one you prefer.
 - Takes into account your level, class, budget and playstyle (melee, agility, caster, healer, tank).
 - Only suggests weapons your character can use, and warns you when your weapon skill is low.
 - Skips items you can't use (profession, class or reputation required).
 - Shows the gain of each suggestion in points, and hides the tiny upgrades.
 - Lists the relics for sale for shamans, paladins and druids, with their effect.
-- Shows the best dungeon loot for your character, with the boss and the dungeon (needs the free add-on [Dungeon Journal](https://www.curseforge.com/wow/addons/dungeonjournal) by Exehn).
+- A small extra: shows the best dungeon loot for your character, with the boss and the dungeon (needs the free add-on [Dungeon Journal](https://www.curseforge.com/wow/addons/dungeonjournal) by Exehn).
 - Adds up the stats you would gain and lose if you bought everything.
-- Lets you choose what matters: the value of each stat, the stats you never want to lose, your spell school, and items for your next levels.
+- Asks a few simple questions to set itself up, with no numbers to type. Advanced settings are there if you want to choose the value of each stat.
 - Works on its own, or with Auctionator if you have it installed.
 
 The add-on never buys anything for you: you always confirm the purchase yourself.
@@ -36,14 +39,14 @@ The add-on never buys anything for you: you always confirm the purchase yourself
 
 1. Open the auction house: the window appears automatically.
 2. Click **Scan** and keep the auction house open until it finishes. The game only allows one scan every 15 minutes.
-3. Choose a tab: **Armor & rings** or **Weapons & trinkets**. The **Dungeons** tab shows what to aim for in dungeons. The **Settings** tab lets you set your own priorities: see the [settings guide](GUIDE.md).
-4. Click **Search** to find an item, or **Next** if it has already been sold.
+3. Choose a tab: **Armor & rings** or **Weapons & trinkets**. The **Dungeons** tab shows what to aim for in dungeons. The **Settings** tab asks how you play. For the advanced settings, see the [settings guide](GUIDE.md).
+4. Click **Search** to find an item, or **Choices** to see the other good items for that slot.
 
 | Command | What it does |
 |---|---|
 | `/stuff` | Opens or closes the window |
 | `/stuff test` | Shows the bonuses read from your gear |
-| `/stuff reset` | Brings back the items you skipped with "Next" |
+| `/stuff reset` | Forgets the items you chose and goes back to the suggested ones |
 
 ## Limitations
 

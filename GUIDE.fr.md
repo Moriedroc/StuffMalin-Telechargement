@@ -1,6 +1,8 @@
 # Guide des réglages de Stuff Malin
 
-**Pressé ?** Choisis ton style de jeu avec le bouton en haut à gauche, fixe ton budget, et ne touche à rien d'autre. Les valeurs de départ conviennent à la plupart des joueurs.
+**Pressé ?** Dans l'onglet **Réglages**, réponds aux questions de la page simple et fixe ton budget. C'est tout : les valeurs de départ conviennent à la plupart des joueurs.
+
+La suite de ce guide explique les **Réglages avancés**, pour ceux qui veulent choisir les valeurs eux-mêmes.
 
 En jeu, passe la souris sur un réglage pour voir son explication.
 
